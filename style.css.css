@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4fff4;
+    color:#333;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.banner img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+.sobre{
+    padding:40px;
+    text-align:center;
+}
+
+.sobre h2{
+    margin-bottom:20px;
+    color:#2e7d32;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.estatisticas{
+    background:#e8f5e9;
+    padding:40px;
+    text-align:center;
+}
+
+.numeros{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-top:20px;
+}
+
+.numero h3{
+    font-size:40px;
+    color:#1b5e20;
+}
+
+.acao{
+    text-align:center;
+    padding:40px;
+}
+
+button{
+    background:#43a047;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#2e7d32;
+}
+
+#mensagem{
+    margin-top:20px;
+    font-size:20px;
+    color:#1b5e20;
+    font-weight:bold;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    .banner img{
+        height:250px;
+    }
+
+    .card{
+        width:90%;
+    }
+
+}

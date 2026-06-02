@@ -1,0 +1,108 @@
+
+
+});<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+    <p>Equilíbrio entre produção e meio ambiente</p>
+</header>
+
+<section class="banner">
+    <img src="imagens/agro.jpg" alt="Agricultura sustentável">
+</section>
+
+<section class="sobre">
+    <h2>O que é Agricultura Sustentável?</h2>
+
+    <p>
+        A agricultura sustentável busca produzir alimentos de qualidade
+        preservando os recursos naturais para as futuras gerações.
+    </p>
+
+    <p>
+        Ela utiliza técnicas que reduzem impactos ambientais,
+        economizam água e protegem o solo.
+    </p>
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>💧 Economia de Água</h3>
+        <p>
+            Sistemas de irrigação inteligentes ajudam a reduzir o desperdício.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🌳 Preservação Ambiental</h3>
+        <p>
+            A proteção das florestas mantém a biodiversidade e o clima equilibrado.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🚜 Tecnologia no Campo</h3>
+        <p>
+            Sensores e inteligência artificial aumentam a produtividade.
+        </p>
+    </div>
+
+</section>
+
+<section class="estatisticas">
+
+    <h2>Impactos Positivos</h2>
+
+    <div class="numeros">
+
+        <div class="numero">
+            <h3 id="agua">0</h3>
+            <p>Litros economizados</p>
+        </div>
+
+        <div class="numero">
+            <h3 id="arvores">0</h3>
+            <p>Árvores preservadas</p>
+        </div>
+
+        <div class="numero">
+            <h3 id="familias">0</h3>
+            <p>Famílias beneficiadas</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="acao">
+
+    <h2>Você sabia?</h2>
+
+    <button id="botao">
+        Clique para descobrir
+    </button>
+
+    <p id="mensagem"></p>
+
+</section>
+
+<footer>
+    <p>
+        Projeto desenvolvido para o Concurso Agrinho 2026
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

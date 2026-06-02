@@ -1,0 +1,39 @@
+let agua = 0;
+let arvores = 0;
+let familias = 0;
+
+const contador = setInterval(() => {
+
+    if (agua < 5000) {
+        agua += 50;
+        document.getElementById("agua").innerText = agua;
+    }
+
+    if (arvores < 1200) {
+        arvores += 12;
+        document.getElementById("arvores").innerText = arvores;
+    }
+
+    if (familias < 800) {
+        familias += 8;
+        document.getElementById("familias").innerText = familias;
+    }
+
+    if (
+        agua >= 5000 &&
+        arvores >= 1200 &&
+        familias >= 800
+    ){
+        clearInterval(contador);
+    }
+
+}, 20);
+
+const botao = document.getElementById("botao");
+
+botao.addEventListener("click", () => {
+
+    document.getElementById("mensagem").innerText =
+    "🌱 A agricultura sustentável produz alimentos, preserva a natureza e garante recursos para as futuras gerações.";
+
+});
